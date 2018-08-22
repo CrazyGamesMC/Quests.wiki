@@ -3,7 +3,7 @@ Every quest has settings and its QuestTasks
 ## Quest Settings
 `DisplayName` - Change the Display Name <br />
 `Lore` - Set the Lore <br />
-`NeededQuests` - Insert here the Quests that are needed to start the quest. Remember to use the QuestID, not the displayname <br />
+`NeededQuests` - Insert here the Quests, that are needed to start the quest. Remember to use the QuestID, not the display name <br />
 `HideIfUnlocked` - Hide the quest, if the player didnt unlock it yet. <br />
 `Cooldown` - Set the cooldown, for reusing the quest <br />
 `Costs` - How much should the player pay, to do the quest? <br />
