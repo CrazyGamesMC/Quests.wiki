@@ -19,3 +19,6 @@ Every quest has settings and its QuestTasks
 `Amount` How often should the player achieve the TaskType? (e.g. How many blocks should be destroyed) <br />
 `Specific` Add the specific tag to set what kind of mob/block/etc. should be killed/destroyed/etc. <br />
 `ExtraData` Some TaskTypes have ExtraData. Example: If you want to kill mobs, ExtraData is the NameTag, the mob should have. <br />
+`RewardCommand` Add this to let the Console execute a command as Reward <br>
+`RewardMoney` Add this to let to add Money as Reward <br>
+`FinishMessage` Add this to let the user get a message, if he finished the task
