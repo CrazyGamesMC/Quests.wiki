@@ -11,3 +11,4 @@ There currently are severall Quest Types. Most of  them can be extended with the
 * EXP_EARN
 * BREED (Supports both Specific and ExtraData)
 * MILK
+* POSITION (Supports Specific. Needs to be used like that: `'x,y,z'` `'14,234,1230'`)
